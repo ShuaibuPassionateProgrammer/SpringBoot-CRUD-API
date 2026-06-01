@@ -10,25 +10,25 @@ public class FoodItems
 {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
-    private int id;
+    private Long id;
     private String name;
     private String price;
 
     public FoodItems() {}
 
-    public FoodItems(int id, String name, String price)
+    public FoodItems(Long id, String name, String price)
     {
         this.id = id;
         this.name = name;
         this.price = price;
     }
 
-    public int getId()
+    public Long getId()
     {
         return id;
     }
 
-    public void setId(int id)
+    public void setId(Long id)
     {
         this.id = id;
     }
