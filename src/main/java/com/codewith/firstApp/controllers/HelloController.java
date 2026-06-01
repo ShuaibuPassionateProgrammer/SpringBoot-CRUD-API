@@ -1,4 +1,4 @@
-package com.codewith.firstApp.controller;
+package com.codewith.firstApp.controllers;
 
 import org.springframework.web.bind.annotation.RestController;
 import org.springframework.web.bind.annotation.GetMapping;
